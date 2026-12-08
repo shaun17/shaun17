@@ -76,11 +76,11 @@
     <tr>
       <td>
         <pre style="background-color: #0d1117; color: #00FF00; padding: 15px; border-radius: 8px; font-family: 'Courier New', monospace; text-align: left"><!--START_SECTION:languages-->
-Swift                     ████████░░░░░░░░░░░░  41.35%
-Python                    ████░░░░░░░░░░░░░░░░  17.85%
-TypeScript                ███░░░░░░░░░░░░░░░░░  15.77%
-JavaScript                ██░░░░░░░░░░░░░░░░░░  10.98%
-Java                      ██░░░░░░░░░░░░░░░░░░   7.96%
+Swift                     ████████░░░░░░░░░░░░  41.62%
+Python                    ████░░░░░░░░░░░░░░░░  17.77%
+TypeScript                ███░░░░░░░░░░░░░░░░░  15.69%
+JavaScript                ██░░░░░░░░░░░░░░░░░░  10.93%
+Java                      ██░░░░░░░░░░░░░░░░░░   7.93%
 <!--END_SECTION:languages--></pre>
       </td>
     </tr>
